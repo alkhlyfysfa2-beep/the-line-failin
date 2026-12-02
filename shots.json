@@ -1,0 +1,740 @@
+{
+ "title": "NEOM's The Line Is Failing",
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "total_words": 1307,
+ "total_duration_sec": 552.0,
+ "shots": [
+  {
+   "id": 1,
+   "section": "COLD OPEN",
+   "style": "MAP",
+   "narration": "In 2021, Saudi Arabia promised the world a city with no cars, no streets and no emissions.",
+   "visual": "Dark satellite map of north-west Saudi Arabia. A glowing cyan line draws itself from the Red Sea coast inland.",
+   "on_screen_text": "THE LINE",
+   "duration_sec": 7.2,
+   "start_sec": 0.0
+  },
+  {
+   "id": 2,
+   "section": "COLD OPEN",
+   "style": "MAP",
+   "narration": "It would be a single building. One hundred and seventy kilometres long. Two hundred metres wide. Five hundred metres tall.",
+   "visual": "Map zooms along the line. Animated dimension labels appear: length, width, height, with a to-scale bar.",
+   "on_screen_text": "170 km x 200 m x 500 m",
+   "duration_sec": 8.4,
+   "start_sec": 7.2
+  },
+  {
+   "id": 3,
+   "section": "COLD OPEN",
+   "style": "CALLOUT",
+   "narration": "Nine million people were meant to live inside it. Today, work on it has been pushed back until after 2030.",
+   "visual": "Counter ticks up to 9,000,000, then a red strike-through and a red timestamp: 'AFTER 2030'.",
+   "on_screen_text": "9,000,000 -> AFTER 2030",
+   "duration_sec": 8.4,
+   "start_sec": 15.6
+  },
+  {
+   "id": 4,
+   "section": "COLD OPEN",
+   "style": "SPLIT",
+   "narration": "The mirrored wall has shrunk to a few kilometres. The population targets have collapsed. And the reported costs are staggering.",
+   "visual": "Before/after split: full 170 km line versus a tiny 2.4 km segment highlighted in red.",
+   "on_screen_text": "170 km -> 2.4 km",
+   "duration_sec": 8.4,
+   "start_sec": 24.0
+  },
+  {
+   "id": 5,
+   "section": "COLD OPEN",
+   "style": "MAP",
+   "narration": "This is the story of how the world's most ambitious city started to disappear.",
+   "visual": "Line on the map fades out segment by segment into darkness.",
+   "on_screen_text": "",
+   "duration_sec": 6.0,
+   "start_sec": 32.4
+  },
+  {
+   "id": 6,
+   "section": "COLD OPEN",
+   "style": "TEXT",
+   "narration": "This is The Line. And it is failing.",
+   "visual": "Title card: 'THE LINE IS FAILING' on black, with a red warning bar.",
+   "on_screen_text": "THE LINE IS FAILING",
+   "duration_sec": 3.6,
+   "start_sec": 38.4
+  },
+  {
+   "id": 7,
+   "section": "THE PROMISE",
+   "style": "MAP",
+   "narration": "Let's start with the dream. NEOM was announced in 2017 by Crown Prince Mohammed bin Salman. It sits on the Red Sea coast, in the north-west of the kingdom.",
+   "visual": "Satellite map of Saudi Arabia, pin drops on the north-west Red Sea coast, NEOM boundary traced.",
+   "on_screen_text": "NEOM - ANNOUNCED 2017",
+   "duration_sec": 12.0,
+   "start_sec": 42.0
+  },
+  {
+   "id": 8,
+   "section": "THE PROMISE",
+   "style": "TIMELINE",
+   "narration": "It was the centrepiece of Vision 2030, his plan to move Saudi Arabia beyond oil. Everything about it was designed to be the biggest, the newest, the first.",
+   "visual": "Timeline bar 2017 to 2030 with 'Vision 2030' label; NEOM marker lights up.",
+   "on_screen_text": "VISION 2030",
+   "duration_sec": 11.6,
+   "start_sec": 54.0
+  },
+  {
+   "id": 9,
+   "section": "THE PROMISE",
+   "style": "MAP",
+   "narration": "Then, in January 2021, he unveiled The Line. Two mirrored walls, rising out of the desert. Running from the coast towards the mountains.",
+   "visual": "Map line extends from the coast to the mountains; two parallel walls rise in simple isometric vector.",
+   "on_screen_text": "JANUARY 2021 - THE LINE UNVEILED",
+   "duration_sec": 9.6,
+   "start_sec": 65.6
+  },
+  {
+   "id": 10,
+   "section": "THE PROMISE",
+   "style": "MAP",
+   "narration": "There would be no cars. No roads. A high-speed train would carry residents from one end to the other in about twenty minutes.",
+   "visual": "Cross-section diagram drawn in code: walls, underground rail, a 20:00 clock counting down.",
+   "on_screen_text": "NO CARS. NO ROADS. 20 MIN END TO END",
+   "duration_sec": 9.6,
+   "start_sec": 75.2
+  },
+  {
+   "id": 11,
+   "section": "THE PROMISE",
+   "style": "TEXT",
+   "narration": "The renders went viral. Architects argued about it. Governments watched. For a moment, it looked as though the future had a postcode.",
+   "visual": "Stylised render frames flash by in a grid, each stamped with a dim 'RENDER' watermark.",
+   "on_screen_text": "RENDER =/= PLAN",
+   "duration_sec": 9.2,
+   "start_sec": 84.8
+  },
+  {
+   "id": 12,
+   "section": "THE PROMISE",
+   "style": "MAP",
+   "narration": "Imagine a skyscraper laid on its side and stretched across the desert. That was the pitch.",
+   "visual": "A skyscraper silhouette rotates 90 degrees and stretches across the map.",
+   "on_screen_text": "",
+   "duration_sec": 6.8,
+   "start_sec": 94.0
+  },
+  {
+   "id": 13,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CALLOUT",
+   "narration": "But even then, the price tag was a warning.",
+   "visual": "Red warning callout slides in over the map.",
+   "on_screen_text": "WARNING: PRICE TAG",
+   "duration_sec": 4.0,
+   "start_sec": 100.8
+  },
+  {
+   "id": 14,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CHART",
+   "narration": "NEOM as a whole was first pitched at five hundred billion dollars. That was the headline number. The one everybody repeated.",
+   "visual": "Animated number counter to $500,000,000,000; a single tall bar grows.",
+   "on_screen_text": "$500 BILLION",
+   "duration_sec": 8.8,
+   "start_sec": 104.8
+  },
+  {
+   "id": 15,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CHART",
+   "narration": "That headline number mattered. It was the figure investors, journalists and the public used to judge everything that followed.",
+   "visual": "Bar stays on screen as a baseline reference line across the chart.",
+   "on_screen_text": "THE BASELINE",
+   "duration_sec": 8.0,
+   "start_sec": 113.6
+  },
+  {
+   "id": 16,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CALLOUT",
+   "narration": "And remember, this was a project with no proven design. No city like it existed anywhere.",
+   "visual": "Map shows a dotted question-mark outline where comparable cities would be; none appear.",
+   "on_screen_text": "NO PRECEDENT",
+   "duration_sec": 6.8,
+   "start_sec": 121.6
+  },
+  {
+   "id": 17,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CHART",
+   "narration": "Then, according to a consultant who spoke to Reuters, The Line alone was going to cost over a trillion dollars.",
+   "visual": "Bar chart: the second bar for The Line overtakes the baseline and passes $1 trillion in red.",
+   "on_screen_text": "THE LINE ALONE: $1 TRILLION+",
+   "duration_sec": 8.4,
+   "start_sec": 128.4
+  },
+  {
+   "id": 18,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CHART",
+   "narration": "In 2022, the crown prince said NEOM's first phase would cost 1.2 trillion riyals. That is about three hundred and twenty billion dollars.",
+   "visual": "Currency conversion graphic: 1.2 trillion SAR = about $320 bn. Source tag: Reuters.",
+   "on_screen_text": "1.2 TRN RIYALS = ~$320 BN",
+   "duration_sec": 9.6,
+   "start_sec": 136.8
+  },
+  {
+   "id": 19,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CHART",
+   "narration": "Half was meant to come from the Public Investment Fund, Saudi Arabia's sovereign wealth fund. The other half, from the private sector.",
+   "visual": "Split donut chart 50/50: PIF versus private sector.",
+   "on_screen_text": "50% PIF / 50% PRIVATE",
+   "duration_sec": 9.2,
+   "start_sec": 146.4
+  },
+  {
+   "id": 20,
+   "section": "REVEAL 1 - THE PRICE",
+   "style": "CALLOUT",
+   "narration": "Remember those figures. They were the optimistic ones.",
+   "visual": "Bars fade to grey and a red line appears above them.",
+   "on_screen_text": "THE OPTIMISTIC ONES",
+   "duration_sec": 3.6,
+   "start_sec": 155.6
+  },
+  {
+   "id": 21,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "CALLOUT",
+   "narration": "Because the Wall Street Journal later reported on an internal audit. And the numbers inside it were on another scale entirely.",
+   "visual": "Document-style card: 'WSJ REPORTING - INTERNAL ESTIMATES' stamped over a blurred page.",
+   "on_screen_text": "INTERNAL ESTIMATES (REPORTED)",
+   "duration_sec": 8.8,
+   "start_sec": 159.2
+  },
+  {
+   "id": 22,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "CHART",
+   "narration": "Internal estimates for The Line started at around one point six trillion dollars in 2021.",
+   "visual": "Timeline chart, first point: 2021 at $1.6 trillion.",
+   "on_screen_text": "2021: $1.6 TRN",
+   "duration_sec": 6.4,
+   "start_sec": 168.0
+  },
+  {
+   "id": 23,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "CHART",
+   "narration": "A year later, an updated estimate put it at roughly four and a half trillion.",
+   "visual": "Second point added: 2022 at $4.5 trillion; the line steepens.",
+   "on_screen_text": "2022: $4.5 TRN",
+   "duration_sec": 6.4,
+   "start_sec": 174.4
+  },
+  {
+   "id": 24,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "CHART",
+   "narration": "And later estimates, reported by the press, reached as much as eight point eight trillion dollars.",
+   "visual": "Third point shoots up to $8.8 trillion; the area under the curve fills red.",
+   "on_screen_text": "LATER: UP TO $8.8 TRN",
+   "duration_sec": 6.8,
+   "start_sec": 180.8
+  },
+  {
+   "id": 25,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "CHART",
+   "narration": "Compare that with the original five hundred billion dollar pitch. It is roughly seventeen times higher.",
+   "visual": "Baseline $500 bn bar next to the $8.8 trn bar with a x17.6 multiplier label.",
+   "on_screen_text": "x17.6 THE ORIGINAL PITCH",
+   "duration_sec": 6.8,
+   "start_sec": 187.6
+  },
+  {
+   "id": 26,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "CHART",
+   "narration": "Compare it with the 2021 figure. It is more than five times higher.",
+   "visual": "Same chart; second multiplier label x5.5 against $1.6 trn.",
+   "on_screen_text": "x5.5 THE 2021 ESTIMATE",
+   "duration_sec": 5.6,
+   "start_sec": 194.4
+  },
+  {
+   "id": 27,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "TEXT",
+   "narration": "These are reported internal figures, not official announcements. Treat them as reporting, not gospel.",
+   "visual": "Small grey disclaimer card on screen: 'Reported figures - not official'.",
+   "on_screen_text": "REPORTED - NOT OFFICIAL",
+   "duration_sec": 6.0,
+   "start_sec": 200.0
+  },
+  {
+   "id": 28,
+   "section": "REVEAL 2 - THE LEAKED NUMBERS",
+   "style": "CALLOUT",
+   "narration": "Meanwhile, the money was running into limits. The Public Investment Fund, NEOM's owner, logged an eight billion dollar write-down in 2025, partly thanks to its futuristic megaproject.",
+   "visual": "PIF logo-free card: 'PIF 2025 WRITE-DOWN: $8 BN' with a red downward arrow.",
+   "on_screen_text": "PIF WRITE-DOWN: $8 BN (2025)",
+   "duration_sec": 11.2,
+   "start_sec": 206.0
+  },
+  {
+   "id": 29,
+   "section": "REVEAL 3 - THE SHRINKING CITY",
+   "style": "MAP",
+   "narration": "Now look at the people. Because a city needs people.",
+   "visual": "Map line fills with small dots representing residents, then pauses.",
+   "on_screen_text": "",
+   "duration_sec": 4.4,
+   "start_sec": 217.2
+  },
+  {
+   "id": 30,
+   "section": "REVEAL 3 - THE SHRINKING CITY",
+   "style": "CHART",
+   "narration": "The Line was expected to house one and a half million residents by 2030.",
+   "visual": "Dot counter fills to 1,500,000 along the line; target year 2030 stamped.",
+   "on_screen_text": "TARGET: 1.5 MILLION BY 2030",
+   "duration_sec": 6.0,
+   "start_sec": 221.6
+  },
+  {
+   "id": 31,
+   "section": "REVEAL 3 - THE SHRINKING CITY",
+   "style": "CALLOUT",
+   "narration": "In April 2024, Bloomberg reported that Saudi Arabia was scaling back NEOM, a project it put at one and a half trillion dollars.",
+   "visual": "Red callout card: 'APRIL 2024 - FIRST SCALE-BACK REPORTED'.",
+   "on_screen_text": "APRIL 2024: SCALE-BACK",
+   "duration_sec": 9.6,
+   "start_sec": 227.6
+  },
+  {
+   "id": 32,
+   "section": "REVEAL 3 - THE SHRINKING CITY",
+   "style": "CHART",
+   "narration": "Reports said fewer than three hundred thousand people would live in The Line by that date.",
+   "visual": "Dot counter collapses from 1.5 m to 300,000 with a red downward animation.",
+   "on_screen_text": "UNDER 300,000",
+   "duration_sec": 6.8,
+   "start_sec": 237.2
+  },
+  {
+   "id": 33,
+   "section": "REVEAL 3 - THE SHRINKING CITY",
+   "style": "CHART",
+   "narration": "Then came another reduction. NEOM as a whole is now aiming for up to one hundred thousand people by 2030.",
+   "visual": "Counter drops again to 100,000; a small note shows the scope changed to NEOM-wide.",
+   "on_screen_text": "NEOM: UP TO 100,000 BY 2030",
+   "duration_sec": 8.4,
+   "start_sec": 244.0
+  },
+  {
+   "id": 34,
+   "section": "REVEAL 3 - THE SHRINKING CITY",
+   "style": "CHART",
+   "narration": "The scope changed between those figures. But the direction never did.",
+   "visual": "Three descending bars side by side: 1.5 m, 300 k, 100 k.",
+   "on_screen_text": "1.5M -> 300K -> 100K",
+   "duration_sec": 4.8,
+   "start_sec": 252.4
+  },
+  {
+   "id": 35,
+   "section": "REVEAL 3 - THE SHRINKING CITY",
+   "style": "CALLOUT",
+   "narration": "The mountain resort of Trojena shrank too. It was once meant to host the Asian Winter Games. Reports now say it will not.",
+   "visual": "Satellite map of the mountain area, a red 'X' over an 'Asian Winter Games' marker.",
+   "on_screen_text": "TROJENA: NO ASIAN WINTER GAMES",
+   "duration_sec": 9.6,
+   "start_sec": 257.2
+  },
+  {
+   "id": 36,
+   "section": "REVEAL 4 - THE REVIEW",
+   "style": "TIMELINE",
+   "narration": "In January 2026, the Financial Times reported that a year-long internal review was nearing its end.",
+   "visual": "Timeline marker: January 2026, with a document icon and a 12-month bar.",
+   "on_screen_text": "JANUARY 2026: THE REVIEW",
+   "duration_sec": 6.8,
+   "start_sec": 266.8
+  },
+  {
+   "id": 37,
+   "section": "REVEAL 4 - THE REVIEW",
+   "style": "SPLIT",
+   "narration": "Its conclusion, according to people briefed on it, was that The Line would be radically scaled back.",
+   "visual": "Full-length line shrinks on the map to a short segment; red callout appears.",
+   "on_screen_text": "RADICALLY SCALED BACK",
+   "duration_sec": 7.2,
+   "start_sec": 273.6
+  },
+  {
+   "id": 38,
+   "section": "REVEAL 4 - THE REVIEW",
+   "style": "SPLIT",
+   "narration": "Architects were reportedly reworking it into something far more modest. A design that reuses existing infrastructure instead of building the original dream.",
+   "visual": "Wireframe of the original design fades to a simpler, shorter outline.",
+   "on_screen_text": "REUSE, NOT REBUILD",
+   "duration_sec": 9.2,
+   "start_sec": 280.8
+  },
+  {
+   "id": 39,
+   "section": "REVEAL 4 - THE REVIEW",
+   "style": "TEXT",
+   "narration": "The crown prince, who chairs NEOM, now wanted something far smaller than first planned. That is how the reports put it.",
+   "visual": "Text card with source tags: FT, Reuters.",
+   "on_screen_text": "'FAR SMALLER' - REPORTED",
+   "duration_sec": 8.8,
+   "start_sec": 290.0
+  },
+  {
+   "id": 40,
+   "section": "REVEAL 4 - THE REVIEW",
+   "style": "MAP",
+   "narration": "Reuters reported that Saudi Arabia was prioritising the parts of NEOM needed to host global sporting events over the next decade.",
+   "visual": "Map highlights the sports-related zones, the rest dims.",
+   "on_screen_text": "PRIORITY: SPORTING EVENTS",
+   "duration_sec": 8.8,
+   "start_sec": 298.8
+  },
+  {
+   "id": 41,
+   "section": "REVEAL 4 - THE REVIEW",
+   "style": "SPLIT",
+   "narration": "Other reports suggested the focus could shift to artificial intelligence and data centres. A very different city from the one in the renders.",
+   "visual": "Before/after split: futuristic city render outline versus server-rack grid.",
+   "on_screen_text": "FROM CITY TO DATA CENTRES?",
+   "duration_sec": 9.6,
+   "start_sec": 307.6
+  },
+  {
+   "id": 42,
+   "section": "REVEAL 4 - THE REVIEW",
+   "style": "TIMELINE",
+   "narration": "The Line had been shrinking on paper for almost two years by then.",
+   "visual": "Timeline bar from April 2024 to January 2026 shrinking in steps.",
+   "on_screen_text": "APR 2024 -> JAN 2026",
+   "duration_sec": 5.6,
+   "start_sec": 317.2
+  },
+  {
+   "id": 43,
+   "section": "REVEAL 5 - THE DELAY",
+   "style": "CALLOUT",
+   "narration": "Then came the quietest, and most important, update.",
+   "visual": "Screen dims; a single red pulse on the map.",
+   "on_screen_text": "",
+   "duration_sec": 3.6,
+   "start_sec": 322.8
+  },
+  {
+   "id": 44,
+   "section": "REVEAL 5 - THE DELAY",
+   "style": "TIMELINE",
+   "narration": "Work on The Line has reportedly been delayed until at least after 2030, as the wealth fund shifts its spending.",
+   "visual": "Timeline: 'The Line' bar pushed past the 2030 marker with a red arrow.",
+   "on_screen_text": "WORK PAUSED UNTIL AFTER 2030",
+   "duration_sec": 8.4,
+   "start_sec": 326.4
+  },
+  {
+   "id": 45,
+   "section": "REVEAL 5 - THE DELAY",
+   "style": "MAP",
+   "narration": "Other reports describe an initial phase of just two point four kilometres, designed for around three hundred thousand residents.",
+   "visual": "Map: only 2.4 km of the line stays lit; label with 300,000 residents.",
+   "on_screen_text": "2.4 KM PHASE - ~300,000 RESIDENTS",
+   "duration_sec": 8.0,
+   "start_sec": 334.8
+  },
+  {
+   "id": 46,
+   "section": "REVEAL 5 - THE DELAY",
+   "style": "CHART",
+   "narration": "Two point four kilometres. That is roughly one point four per cent of the original length.",
+   "visual": "Bar comparison: 170 km vs 2.4 km, percentage 1.4% shown in red.",
+   "on_screen_text": "~1.4% OF THE ORIGINAL",
+   "duration_sec": 6.8,
+   "start_sec": 342.8
+  },
+  {
+   "id": 47,
+   "section": "REVEAL 5 - THE DELAY",
+   "style": "SPLIT",
+   "narration": "In July 2026, the trade outlet AGBI reported that NEOM had rebranded The Line. Its website had dropped the futuristic promises.",
+   "visual": "Mock website banner before/after: bold claims fade out.",
+   "on_screen_text": "JULY 2026: REBRAND (AGBI)",
+   "duration_sec": 8.8,
+   "start_sec": 349.6
+  },
+  {
+   "id": 48,
+   "section": "REVEAL 5 - THE DELAY",
+   "style": "MAP",
+   "narration": "Across Saudi Arabia's giga-projects, officials now speak about fiscal discipline. Projects, they say, will be scaled back, delayed or accelerated to fit new priorities.",
+   "visual": "Map of Saudi Arabia with several project markers re-ordered by priority.",
+   "on_screen_text": "FISCAL DISCIPLINE",
+   "duration_sec": 10.0,
+   "start_sec": 358.4
+  },
+  {
+   "id": 49,
+   "section": "REVEAL 5 - THE DELAY",
+   "style": "TIMELINE",
+   "narration": "Priorities include Expo 2030 and the World Cup. Money is finite, even for a sovereign wealth fund.",
+   "visual": "Two event icons (Expo 2030, World Cup) light up on the timeline.",
+   "on_screen_text": "EXPO 2030 - WORLD CUP",
+   "duration_sec": 7.2,
+   "start_sec": 368.4
+  },
+  {
+   "id": 50,
+   "section": "THE TIMELINE",
+   "style": "TIMELINE",
+   "narration": "Let's pull the dates together. 2017: NEOM is announced.",
+   "visual": "Horizontal timeline begins; first node 2017 lights up.",
+   "on_screen_text": "2017",
+   "duration_sec": 4.0,
+   "start_sec": 375.6
+  },
+  {
+   "id": 51,
+   "section": "THE TIMELINE",
+   "style": "TIMELINE",
+   "narration": "2021: The Line is unveiled to the world.",
+   "visual": "Node 2021 lights up with a small render thumbnail outline.",
+   "on_screen_text": "2021",
+   "duration_sec": 3.6,
+   "start_sec": 379.6
+  },
+  {
+   "id": 52,
+   "section": "THE TIMELINE",
+   "style": "TIMELINE",
+   "narration": "2022: The first phase is priced at 1.2 trillion riyals.",
+   "visual": "Node 2022 with the price tag.",
+   "on_screen_text": "2022",
+   "duration_sec": 4.4,
+   "start_sec": 383.2
+  },
+  {
+   "id": 53,
+   "section": "THE TIMELINE",
+   "style": "TIMELINE",
+   "narration": "April 2024: the first reported scale-back.",
+   "visual": "Node April 2024 in amber.",
+   "on_screen_text": "APRIL 2024",
+   "duration_sec": 2.8,
+   "start_sec": 387.6
+  },
+  {
+   "id": 54,
+   "section": "THE TIMELINE",
+   "style": "TIMELINE",
+   "narration": "January 2026: reports of a radical redesign after a year-long review.",
+   "visual": "Node January 2026 in red.",
+   "on_screen_text": "JANUARY 2026",
+   "duration_sec": 4.8,
+   "start_sec": 390.4
+  },
+  {
+   "id": 55,
+   "section": "THE TIMELINE",
+   "style": "TIMELINE",
+   "narration": "July 2026: The Line is rebranded and the promises disappear from the website.",
+   "visual": "Node July 2026 in red.",
+   "on_screen_text": "JULY 2026",
+   "duration_sec": 5.6,
+   "start_sec": 395.2
+  },
+  {
+   "id": 56,
+   "section": "THE TIMELINE",
+   "style": "CALLOUT",
+   "narration": "Nine years from announcement to retreat.",
+   "visual": "Timeline highlights the span 2017-2026 and counts to 9.",
+   "on_screen_text": "9 YEARS",
+   "duration_sec": 2.8,
+   "start_sec": 400.8
+  },
+  {
+   "id": 57,
+   "section": "WHY IT FAILED",
+   "style": "TEXT",
+   "narration": "So what went wrong?",
+   "visual": "Black frame with a red question mark.",
+   "on_screen_text": "WHY?",
+   "duration_sec": 2.0,
+   "start_sec": 403.6
+  },
+  {
+   "id": 58,
+   "section": "WHY IT FAILED",
+   "style": "MAP",
+   "narration": "First, scale. A straight line 170 kilometres long has to cross desert, mountains and coastline. Every kilometre needs power, water, rail and people.",
+   "visual": "Map line cut into 170 segments, each with small icons for power, water and rail.",
+   "on_screen_text": "SCALE",
+   "duration_sec": 9.6,
+   "start_sec": 405.6
+  },
+  {
+   "id": 59,
+   "section": "WHY IT FAILED",
+   "style": "CHART",
+   "narration": "Second, money. Every revision made the bill larger. Reports describe a project colliding with hard limits of engineering and finance.",
+   "visual": "Cost chart reappears with rising bars and the PIF write-down marker.",
+   "on_screen_text": "MONEY",
+   "duration_sec": 8.4,
+   "start_sec": 415.2
+  },
+  {
+   "id": 60,
+   "section": "WHY IT FAILED",
+   "style": "CHART",
+   "narration": "Third, demand. A city needs residents, jobs and reasons to move. The population targets show how fast expectations fell.",
+   "visual": "Population bars reappear, shrinking.",
+   "on_screen_text": "DEMAND",
+   "duration_sec": 8.0,
+   "start_sec": 423.6
+  },
+  {
+   "id": 61,
+   "section": "WHY IT FAILED",
+   "style": "TIMELINE",
+   "narration": "And fourth, priorities. Saudi Arabia now has other deadlines, from Expo 2030 to the World Cup. Reports suggest the fund's priorities are changing.",
+   "visual": "Timeline of 2030 events with arrows pointing away from The Line.",
+   "on_screen_text": "PRIORITIES",
+   "duration_sec": 9.6,
+   "start_sec": 431.6
+  },
+  {
+   "id": 62,
+   "section": "WHY IT FAILED",
+   "style": "MAP",
+   "narration": "None of this means NEOM is gone. Parts of it continue. But The Line, the thing that made it famous, is no longer the promise.",
+   "visual": "Map with NEOM region still lit, but the long line is gone.",
+   "on_screen_text": "NEOM CONTINUES. THE LINE DOESN'T.",
+   "duration_sec": 10.4,
+   "start_sec": 441.2
+  },
+  {
+   "id": 63,
+   "section": "THE VERDICT",
+   "style": "CALLOUT",
+   "narration": "Notice the pattern in the reporting. Not a dramatic cancellation. A series of reviews, redesigns and delays.",
+   "visual": "Three red stamps appear one after another: REVIEW, REDESIGN, DELAY.",
+   "on_screen_text": "REVIEW - REDESIGN - DELAY",
+   "duration_sec": 7.2,
+   "start_sec": 451.6
+  },
+  {
+   "id": 64,
+   "section": "THE VERDICT",
+   "style": "TEXT",
+   "narration": "Each one is described in careful language. Scaled back. Reworked. Reprioritised. Rarely 'failed'.",
+   "visual": "Word list on screen; 'failed' glows red at the end.",
+   "on_screen_text": "",
+   "duration_sec": 5.6,
+   "start_sec": 458.8
+  },
+  {
+   "id": 65,
+   "section": "THE VERDICT",
+   "style": "SPLIT",
+   "narration": "So is it fair to call it failing? Judge for yourself. A promise of nine million people. A target now measured in the low hundreds of thousands, or lower. A schedule pushed beyond 2030.",
+   "visual": "Three-column before/after comparison: promise, target, schedule.",
+   "on_screen_text": "9M -> <=300K. 2030 -> AFTER 2030",
+   "duration_sec": 14.0,
+   "start_sec": 464.4
+  },
+  {
+   "id": 66,
+   "section": "THE VERDICT",
+   "style": "SPLIT",
+   "narration": "The honest answer: The Line as it was sold no longer exists. What replaces it is smaller, slower and different.",
+   "visual": "Original render outline fades; a shorter, plainer outline remains.",
+   "on_screen_text": "THE LINE, AS SOLD, NO LONGER EXISTS",
+   "duration_sec": 8.4,
+   "start_sec": 478.4
+  },
+  {
+   "id": 67,
+   "section": "THE VERDICT",
+   "style": "TEXT",
+   "narration": "Here is the pattern. A spectacular render. A huge headline number. Then a quiet revision, and another, and another.",
+   "visual": "Three-step icon sequence: render, headline number, revision.",
+   "on_screen_text": "",
+   "duration_sec": 8.0,
+   "start_sec": 486.8
+  },
+  {
+   "id": 68,
+   "section": "THE VERDICT",
+   "style": "CHART",
+   "narration": "A five hundred billion dollar pitch. A trillion dollar line. A reported eight trillion dollar estimate. And a prototype of a few kilometres.",
+   "visual": "Four horizontal bars of decreasing physical length but rising cost labels.",
+   "on_screen_text": "$500 BN -> $1 TRN -> $8.8 TRN -> 2.4 KM",
+   "duration_sec": 9.6,
+   "start_sec": 494.8
+  },
+  {
+   "id": 69,
+   "section": "THE VERDICT",
+   "style": "CALLOUT",
+   "narration": "The lesson is not that big ideas are bad. It is that a render is not a plan.",
+   "visual": "Render thumbnail and a plan document side by side; the plan has a tick.",
+   "on_screen_text": "A RENDER IS NOT A PLAN",
+   "duration_sec": 7.6,
+   "start_sec": 504.4
+  },
+  {
+   "id": 70,
+   "section": "THE VERDICT",
+   "style": "TEXT",
+   "narration": "A plan has a budget that survives contact with reality. A plan has people who want to live there.",
+   "visual": "Checklist: budget, people, schedule. Items tick in.",
+   "on_screen_text": "",
+   "duration_sec": 8.0,
+   "start_sec": 512.0
+  },
+  {
+   "id": 71,
+   "section": "THE VERDICT",
+   "style": "TEXT",
+   "narration": "So the next time you see a spectacular render, ask three questions. Who is paying? Who is moving in? And when does it open?",
+   "visual": "Three numbered questions pop on screen one by one.",
+   "on_screen_text": "WHO PAYS? WHO MOVES IN? WHEN DOES IT OPEN?",
+   "duration_sec": 10.0,
+   "start_sec": 520.0
+  },
+  {
+   "id": 72,
+   "section": "THE VERDICT",
+   "style": "MAP",
+   "narration": "That's The Line. A city that was supposed to change how humanity lives. For now, it is a lesson in how fast a render can outrun reality.",
+   "visual": "Final shot: the long line on the map, fading to a short segment, then black.",
+   "on_screen_text": "",
+   "duration_sec": 11.2,
+   "start_sec": 530.0
+  },
+  {
+   "id": 73,
+   "section": "THE VERDICT",
+   "style": "TEXT",
+   "narration": "If you want more videos on megaprojects that promised everything and delivered less, subscribe. And tell me in the comments: which one should we cover next?",
+   "visual": "End card: subscribe prompt and 'NEXT: ?' with three placeholder project cards.",
+   "on_screen_text": "WHICH MEGAPROJECT NEXT?",
+   "duration_sec": 10.8,
+   "start_sec": 541.2
+  }
+ ]
+}
